@@ -1,0 +1,15 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091" },
+  "version": "v0.1.1",
+  "id": "chatgpt.spamstabilizer",
+  "name": "Spam Stabilizer",
+  "developer": "ChatGPT",
+  "description": "Experimental spam timing assistant for Geometry Dash 2.2091.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Enable stabilizer", "description": "Enable timing assistance (prototype).", "default": false },
+    "target-ms": { "type": "int", "name": "Target interval (ms)", "description": "Target time between clicks. Set to 0 to use the learned interval.", "default": 0, "min": 0, "max": 500 },
+    "strength": { "type": "int", "name": "Correction strength (%)", "description": "How strongly the timing controller should correct deviations.", "default": 50, "min": 0, "max": 100 },
+    "auto-takeover": { "type": "bool", "name": "Automatic takeover", "description": "Allow controlled input generation when timing becomes unstable.", "default": true }
+  }
+}
